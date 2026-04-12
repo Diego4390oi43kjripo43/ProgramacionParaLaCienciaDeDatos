@@ -29,3 +29,4 @@ El proyecto puede ejecutarse directamente desde el notebook sin configuraciones 
 ## Estructura
 - /data → datos
 - notebook.ipynb → análisis completo
+- doc -> informe
